@@ -1,1 +1,1 @@
-17edf969a0875299be76350a0da5dbeee04954e7ed22c057f39daaca1ded9991  TermLauncher-Kali-Blue.apk
+7c356b0fdcee57051bdc46a940f3c959a69727d9022d43eeb6ea9a223b272a11  TermLauncher-4.6.62.apk

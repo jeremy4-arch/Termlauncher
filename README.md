@@ -1,80 +1,56 @@
-# TermLauncher — Powerful terminal home launcher with unique features!
+# TermLauncher
 
-A terminal-first Android launcher with a Kali-inspired blue interface, customizable home screen, and built-in utility features.
+TermLauncher is a customizable Android launcher with a terminal-style interface and practical tools for media, apps, and everyday use.
 
-[**Download the latest APK**](https://github.com/jeremy4-arch/Termlauncher/releases/latest)
+[**Download the latest release**](https://github.com/jeremy4-arch/Termlauncher/releases/latest)
 
 ## Release details
 
 | Item | Value |
 | --- | --- |
-| Version | 4.6.61-clean-tools (version code 103) |
+| Version | 4.6.62-default-updater (version code 104) |
 | Package ID | `com.termlauncher.app` |
 | Minimum Android | Android 7.0 (API 24) |
 | Supported ABI | ARM64 (`arm64-v8a`) |
-| Release | [v4.6.61-clean-tools](https://github.com/jeremy4-arch/Termlauncher/releases/tag/v4.6.61-clean-tools) |
+| Latest release | [TermLauncher 4.6.62](https://github.com/jeremy4-arch/Termlauncher/releases/tag/v4.6.62-default-updater) |
 
 ## Features
 
-### Terminal and productivity
+### Launcher and terminal
 
-- Kali-inspired blue terminal interface with customizable prompts, colors, fonts, and wallpaper
-- Multiple terminal sessions, tabs, and split-screen terminal panes
-- Built-in command catalog with searchable help, command details, history, and aliases
-- Workspace navigation and file tools, plus integrated Notes and code editor views
-- Browse installed Android apps and launch them by name
-- Optional Termux command bridge for running shell commands in Termux
+- Set TermLauncher as the default Android Home app from the app menu or with `set-default-launcher`
+- Customizable terminal prompts, colors, fonts, text size, and wallpaper
+- Multiple terminal sessions, tabs, and split panes
+- Built-in command catalog, searchable help, command history, and aliases
+- Workspace file tools, Notes, and a code editor
+- Browse and open installed Android apps by name
+- Optional Termux command bridge
 
-### YouTube downloads and media
+### Downloads and media
 
-- Built-in **YTDL / YouTube Downloader** for supported public YouTube links
-- Download video as MP4, or audio as MP3 or M4A, with progress and cancellation controls
-- Save completed downloads to `Downloads/TermLauncher`
-- Update the bundled yt-dlp engine from the downloader screen
-- Built-in music and video players for local media
+- Built-in YTDL downloader for supported public YouTube links
+- Download video as MP4 or audio as MP3/M4A, with progress and cancellation controls
+- Save downloads to `Downloads/TermLauncher`
+- Built-in players for local music and video
 
 ### Android tools and privacy
 
-- Wi-Fi network scanning and Android Wi-Fi settings shortcuts
-- Bluetooth device controls through Android settings
-- Optional notification access integration
-- Shizuku/ADB tools when the required companion service and permissions are available
+- Check GitHub Releases for newer versions from the app menu or with `check-update`
+- Wi-Fi scanning and Android Wi-Fi settings shortcuts
+- Bluetooth controls through Android settings
+- Optional notification access and Shizuku/ADB tools
 - Private Vault and app lock
 
-**About the animated terminal feed:** Its activity messages are a visual interface effect. They do not encrypt commands or perform the cryptographic operations depicted in the animation. The YTDL downloader is a separate functional feature.
+**About the animated terminal feed:** Its activity messages are visual effects. They do not encrypt commands or perform the cryptographic operations shown.
 
 ## Install
 
-1. Download `TermLauncher-Kali-Blue.apk` from the [Releases page](https://github.com/jeremy4-arch/Termlauncher/releases/latest).
-2. Open the APK on your Android device and follow the install or update prompt.
+1. Download `TermLauncher-4.6.62.apk` from the [latest release](https://github.com/jeremy4-arch/Termlauncher/releases/latest).
+2. Open the APK on your Android device and follow Android's install or update prompt.
 3. If Android blocks installation, allow installs from the app used to open the APK and try again.
 
-To update an existing installation, the APK must be signed with the same certificate as the installed version.
+The APK is signed with the same certificate as the previous release, so it can update an existing TermLauncher installation. Android checks the APK signature during installation. A SHA-256 checksum is also available with each release for optional verification.
 
-## Verify the download
+## Project
 
-The published APK passed Android APK signature verification (v2 and v3). A SHA-256 checksum is included with the release so you can check that your downloaded file matches the published artifact.
-
-Place `TermLauncher-Kali-Blue.apk` and `SHA256SUMS.txt` in the same directory, then run:
-
-```sh
-sha256sum -c SHA256SUMS.txt
-```
-
-Expected result:
-
-```text
-TermLauncher-Kali-Blue.apk: OK
-```
-
-You can also independently verify the Android signature with `apksigner` from the Android SDK Build Tools:
-
-```sh
-apksigner verify --verbose --print-certs TermLauncher-Kali-Blue.apk
-```
-
-A valid signature confirms the APK is signed. To confirm update compatibility, compare the signer certificate with the certificate used by the version already installed on your device.
-
-## Repository contents
-
-This repository publishes the signed APK and release documentation. The Android project source is maintained separately. No open-source license is included here.
+This repository publishes TermLauncher release files and documentation. The Android project source is maintained separately. No open-source license is included in this repository.
