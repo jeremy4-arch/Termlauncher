@@ -1,4 +1,4 @@
-# TermLauncher — Kali Blue
+# TermLauncher — Powerful terminal home launcher with unique features!
 
 A terminal-first Android launcher with a Kali-inspired blue interface, customizable home screen, and built-in utility features.
 
