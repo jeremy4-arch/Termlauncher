@@ -14,17 +14,34 @@ A terminal-first Android launcher with a Kali-inspired blue interface, customiza
 | Supported ABI | ARM64 (`arm64-v8a`) |
 | Release | [v4.6.61-clean-tools](https://github.com/jeremy4-arch/Termlauncher/releases/tag/v4.6.61-clean-tools) |
 
-## Highlights
+## Features
 
-- Kali-inspired blue terminal interface and customizable prompt
-- Multi-session and split terminal layouts
-- Animated terminal activity feed
-- Home screen appearance and wallpaper customization
-- Local music and video playback
-- Optional Termux bridge and Shizuku/ADB tools
-- Private vault and app lock
+### Terminal and productivity
 
-**About the animated feed:** The activity messages are a visual interface effect. They do not encrypt commands or perform the cryptographic operations depicted in the animation.
+- Kali-inspired blue terminal interface with customizable prompts, colors, fonts, and wallpaper
+- Multiple terminal sessions, tabs, and split-screen terminal panes
+- Built-in command catalog with searchable help, command details, history, and aliases
+- Workspace navigation and file tools, plus integrated Notes and code editor views
+- Browse installed Android apps and launch them by name
+- Optional Termux command bridge for running shell commands in Termux
+
+### YouTube downloads and media
+
+- Built-in **YTDL / YouTube Downloader** for supported public YouTube links
+- Download video as MP4, or audio as MP3 or M4A, with progress and cancellation controls
+- Save completed downloads to `Downloads/TermLauncher`
+- Update the bundled yt-dlp engine from the downloader screen
+- Built-in music and video players for local media
+
+### Android tools and privacy
+
+- Wi-Fi network scanning and Android Wi-Fi settings shortcuts
+- Bluetooth device controls through Android settings
+- Optional notification access integration
+- Shizuku/ADB tools when the required companion service and permissions are available
+- Private Vault and app lock
+
+**About the animated terminal feed:** Its activity messages are a visual interface effect. They do not encrypt commands or perform the cryptographic operations depicted in the animation. The YTDL downloader is a separate functional feature.
 
 ## Install
 
